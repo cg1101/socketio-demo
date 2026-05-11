@@ -6,5 +6,5 @@ Flask-Migrate >=1.5.1
 PyMySQL >= 0.6.7
 marshmallow >= 2.4.2
 
-Flask-SocketIO >= 1.2
+Flask-SocketIO >= 5.6.1
 greenlet >= 0.4.2
