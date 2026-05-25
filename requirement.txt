@@ -1,4 +1,4 @@
-sqlalchemy >= 1.0.11
+sqlalchemy >= 2.0.50
 flask >= 0.10.1
 Flask-Script >= 2.0.3
 Flask-SQLAlchemy >= 2.1
